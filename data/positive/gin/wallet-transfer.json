@@ -1,0 +1,39 @@
+[
+  {
+    "name": "DemoDFSP1 to DemoDFSP2 happy path",
+    "homeTransactionId": "Auto1234567890",
+    "sourceWallet": { "fspId": "DemoDFSP1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "DemoDFSP2", "idType": "MSISDN", "idValue": "9883877143", "type": "CONSUMER" },
+    "amount": "2000",
+    "currency": "GNF",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation"
+  },
+  {
+    "name": "DemoDFSP2 to DemoDFSP1 happy path",
+    "homeTransactionId" :"Auto1234567890",
+    "sourceWallet": { "fspId": "DemoDFSP2", "idType": "MSISDN", "idValue": "9883877143", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "DemoDFSP1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "amount": "3000",
+    "currency": "GNF",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation"
+  },
+ {   
+    "name": "DemoDFSP1 to PayCard happy path",
+    "homeTransactionId": "Auto1234567890",
+    "sourceWallet": { "fspId": "DemoDFSP1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" , "firstName": "John" },
+    "destinationWallet": { "fspId": "PayCardGN", "idType": "MSISDN", "idValue": "341529917", "type": "CONSUMER" },
+    "amount": "3000",
+    "currency": "GNF",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation"
+  }
+
+]

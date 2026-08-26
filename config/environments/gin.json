@@ -1,0 +1,5 @@
+{
+  "environmentName": "gin",
+  "baseUrl": "https://pivotal.stg-hub.gimpss.com/secured",
+  "requestTimeoutMs": 200000
+}

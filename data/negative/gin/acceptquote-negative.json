@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Reject quote before party acceptance",
+    "sourceWallet": "Wallet4",
+    "expectedStatus": 400,
+    "expectedErrorCode": "INVALID_STATE"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "name": "wallet1 to wallet2 happy path",
+    "sourceWallet": { "fspId": "wallet1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "wallet2", "idType": "MSISDN", "idValue": "9883877143", "type": "CONSUMER" },
+    "amount": "1000",
+    "currency": "XOF",
+    "amountType": "SEND",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation By Moni"
+  },
+  {
+    "name": "wallet2 to wallet1 happy path",
+    "sourceWallet": { "fspId": "wallet2", "idType": "MSISDN", "idValue": "9883877143", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "wallet1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "amount": "2000",
+    "currency": "XOF",
+    "amountType": "SEND",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation By Moni"
+  }
+
+]

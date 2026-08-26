@@ -1,0 +1,5 @@
+{
+  "environmentName": "uat",
+  "baseUrl": "https://replace-with-uat-base-url.example.com",
+  "requestTimeoutMs": 30000
+}

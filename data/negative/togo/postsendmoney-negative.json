@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Reject zero amount",
+    "sourceWallet": { "fspId": "wallet1", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "wallet2", "idType": "MSISDN", "idValue": "9883877143", "type": "CONSUMER" },
+    "amount": "0",
+    "currency": "XOF",
+    "amountType": "SEND",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "expectedStatus": 200
+  }
+]

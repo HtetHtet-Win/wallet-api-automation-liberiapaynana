@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Accept party with different amount",
+    "sourceWallet": "wallet1",
+    "amountOverride": "0",
+    "expectedStatus": 200
+  }
+]

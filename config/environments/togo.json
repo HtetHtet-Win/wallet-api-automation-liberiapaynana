@@ -1,0 +1,8 @@
+{
+  "environmentName": "togo",
+  "baseUrls": {
+    "wallet1": "https://core-connector-wallet1.stg-pm4ml.togopay.tg/secured",
+    "wallet2": "https://core-connector-wallet2.stg-pm4ml.togopay.tg/secured"
+  },
+  "requestTimeoutMs": 120000
+}

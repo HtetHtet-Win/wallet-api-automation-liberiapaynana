@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Orange to kanacash happy path",
+    "homeTransactionId": "Auto1234567890",
+    "sourceWallet": { "fspId": "orange", "idType": "MSISDN", "idValue": "9883877142", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "kanakash", "idType": "MSISDN", "idValue": "102771234567", "type": "CONSUMER" },
+    "amount": "2000",
+    "currency": "LRD",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation"
+  }
+
+]

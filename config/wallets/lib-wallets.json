@@ -1,0 +1,10 @@
+{
+  "DemoDFSP1": {
+    "fspiopSource": "DemoDFSP1",
+    "privateKeyPath": "secrets/lib/DemoDFSP1.pem"
+  },
+  "orange": {
+    "fspiopSource": "orange",
+    "privateKeyPath": "secrets/lib/orange.pem"
+  }
+}

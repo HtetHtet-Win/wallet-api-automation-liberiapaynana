@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Reject quote before completion",
+    "sourceWallet": "wallet1",
+    "expectedStatus": 500,
+    "expectedErrorCode": "2000"
+  }
+]

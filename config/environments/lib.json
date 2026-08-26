@@ -1,0 +1,5 @@
+{
+  "environmentName": "lib",
+  "baseUrl": "https://pivotal.stg.paynana.org/secured",
+  "requestTimeoutMs": 200000
+}

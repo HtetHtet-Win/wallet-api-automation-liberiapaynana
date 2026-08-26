@@ -1,0 +1,25 @@
+{
+  "name": "wallet-api-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data-driven Playwright API automation for dynamic wallet integrations",
+  "scripts": {
+    "test": "playwright test",
+    "test:sendmoney": "playwright test tests/api/positive/api1-send-money.spec.ts",
+    "test:acceptparty": "playwright test tests/api/positive/api2-accept-party.spec.ts",
+    "test:acceptquote": "playwright test tests/api/positive/api3-accept-quote.spec.ts",
+    "test:positive": "playwright test tests/api/positive",
+    "test:negative": "playwright test tests/api/negative",
+    "test:e2e": "playwright test tests/e2e",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.0.0",
+    "jose": "^6.0.0",
+    "typescript": "^5.9.0"
+  },
+  "type": "module"
+}

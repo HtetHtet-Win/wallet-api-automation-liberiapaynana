@@ -1,0 +1,9 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+reports/
+secrets/**/*.pem
+!secrets/**/.gitkeep
+BEGINNER_GUIDE.md
+.DS_Store

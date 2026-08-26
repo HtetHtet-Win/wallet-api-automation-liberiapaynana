@@ -1,0 +1,10 @@
+{
+  "wallet1": {
+    "fspiopSource": "wallet1",
+    "privateKeyPath": "secrets/togo/wallet1.pem"
+  },
+  "wallet2": {
+    "fspiopSource": "wallet2",
+    "privateKeyPath": "secrets/togo/wallet2.pem"
+  }
+}

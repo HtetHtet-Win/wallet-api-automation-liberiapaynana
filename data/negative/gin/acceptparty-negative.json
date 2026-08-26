@@ -1,0 +1,36 @@
+[
+   {
+    "name": "Unsupported currency",
+    "homeTransactionId": "AutomationTest_001",
+    "sourceWallet": { "fspId": "PayCardGN", "idType": "MSISDN", "idValue": "341529917", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "OrangeMoneyGN", "idType": "MSISDN", "idValue": "620572908", "type": "CONSUMER" },
+    "amount": "2000",
+    "currency": "AED",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation",
+    "expectedStatus": 400,
+    "expectedStatusCode": "3102",
+    "expectedMessage": "Please fill out the complete and correct information.",
+    "expectedLocaleMessage": "Please fill out the complete and correct information.",
+    "expectedDetailedDescription": "Destination FSP Error - Unsupported participant"
+  },
+  {
+    "name": "Amount Zero",
+    "homeTransactionId": "AutomationTest_001",
+    "sourceWallet": { "fspId": "PayCardGN", "idType": "MSISDN", "idValue": "341529917", "type": "CONSUMER" },
+    "destinationWallet": { "fspId": "OrangeMoneyGN", "idType": "MSISDN", "idValue": "620572908", "type": "CONSUMER" },
+    "amount": "0",
+    "currency": "GNF",
+    "amountType": "RECEIVE",
+    "transactionType": "TRANSFER",
+    "subScenario": "PERSON_TO_PERSON",
+    "note": "QA automation",
+    "expectedStatus": 400,
+    "expectedStatusCode": "3000",
+    "expectedMessage": "Please try again later. If you still cannot do the payment, please contact your service provider.",
+    "expectedLocaleMessage": "Please try again later. If you still cannot do the payment, please contact your service provider.",
+    "expectedDetailedDescription": "{errorCode:NO_SUITABLE_FORMULA_FOUND,message:No suitable formula found for the given amount.}"
+  }
+]

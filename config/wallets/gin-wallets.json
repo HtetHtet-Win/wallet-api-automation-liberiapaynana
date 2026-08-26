@@ -1,0 +1,18 @@
+{
+  "DemoDFSP1": {
+    "fspiopSource": "DemoDFSP1",
+    "privateKeyPath": "secrets/gin/DemoDFSP1.pem"
+  },
+  "DemoDFSP2": {
+    "fspiopSource": "DemoDFSP2",
+    "privateKeyPath": "secrets/gin/DemoDFSP2.pem"
+  },
+  "PayCardGN": {
+    "fspiopSource": "PayCardGN",
+    "privateKeyPath": "secrets/gin/PayCardGN.pem"
+  },
+  "DemoDFSP5": {
+    "fspiopSource": "DemoDFSP5",
+    "privateKeyPath": "secrets/gin/DemoDFSP5.pem"
+  }
+}
